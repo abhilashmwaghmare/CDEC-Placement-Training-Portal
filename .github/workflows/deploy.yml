@@ -33,6 +33,7 @@ jobs:
           mkdir -p site
           cp index.html site/
           cp -a src site/src
+          cp -a 60-Sec-Video-Intro-SOP site/60-Sec-Video-Intro-SOP
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
