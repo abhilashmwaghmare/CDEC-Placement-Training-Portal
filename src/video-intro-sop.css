@@ -103,5 +103,13 @@ a.pill-btn{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .vs-check-card input{accent-color:#ea580c;margin-top:2px}
 .vs-check-card label b{color:#16a34a;text-align:center}
 
+.vs-demo-card{background:linear-gradient(135deg,#091126,#132238);border-radius:18px;border:1px solid rgba(255,255,255,.12);border-top:4px solid #ea580c;padding:18px 20px;margin-bottom:18px;color:#fff;box-shadow:0 14px 36px rgba(9,17,38,.16)}
+.vs-demo-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.vs-demo-head h3{margin:2px 0 0;font-size:16px;color:#fff}
+.vs-demo-head small{font-size:11.5px;color:#94a3b8;display:block;margin-top:2px}
+.vs-demo-player{width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block;border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.vs-demo-note{margin-top:10px;font-size:11.5px;color:#cbd5e1}
+.vs-demo-note b{color:#fdba74}
+
 @media(max-width:1024px){.vs-grid-2,.vs-scripts-grid{grid-template-columns:1fr}}
 @media(max-width:680px){.vs-hero{padding:20px;flex-direction:column;align-items:flex-start}.vs-hero h2{font-size:23px}.vs-score{width:84px;height:84px}.vs-score b{font-size:22px}.vs-tools-grid,.vs-ethics{grid-template-columns:1fr}.vs-pdf-frame{height:64vh;min-height:460px}}
